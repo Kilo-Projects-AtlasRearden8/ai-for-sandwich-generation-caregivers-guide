@@ -1,0 +1,17 @@
+{
+  "name": "ai-for-sandwich-generation-caregivers-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for adults caring for kids and aging parents: scheduling, medical paperwork, family updates, benefits research with free AI, plus a printable care-organizer worksheet. Education only. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
